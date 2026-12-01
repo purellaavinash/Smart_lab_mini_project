@@ -58,7 +58,7 @@ A separate external interrupt enables RTC editing mode, allowing administrators 
 
 ##  Block Diagram
 
-![Block Diagram](SmartLab Guardian System Architecture.png)
+![SmartLab Guardian System Architecture](https://github.com/purellaavinash/Smart_lab_mini_project/blob/978f40d867519a02967ae65935beac79e9859e93/SmartLab%20Guardian%20System%20Architecture.png?raw=true)
 
 ##  Circuit Diagrams
 
