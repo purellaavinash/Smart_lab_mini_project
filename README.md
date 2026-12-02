@@ -64,7 +64,7 @@ A separate external interrupt enables RTC editing mode, allowing administrators 
 
 ### LPC2148 Circuit
 
-![LPC2148 Circuit](images/lpc2148-circuit.png)
+![LPC2148 Circuit](https://github.com/purellaavinash/Smart_lab_mini_project/blob/2890285db8cd3936df49d7d05d5d12a05ef0a9d5/LPC2148.jpeg)
 
 ### LCD Interfacing
 
