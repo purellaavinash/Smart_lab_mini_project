@@ -68,7 +68,7 @@ A separate external interrupt enables RTC editing mode, allowing administrators 
 
 ### LCD Interfacing
 
-![LCD Circuit](https://github.com/purellaavinash/Smart_lab_mini_project/blob/2e8e561f4df6cbd2e1e8a0da310e5061bfdb3fb5/LCD%20INTERFACE.png)
+![LCD Circuit](https://github.com/purellaavinash/Smart_lab_mini_project/blob/4f809a027e8d5c862393b044714c6fb34fc26f5e/LCD%20INTERFACE2.png)
 
 ### RTC Interfacing
 
