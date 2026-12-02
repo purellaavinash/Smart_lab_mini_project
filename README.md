@@ -70,36 +70,9 @@ A separate external interrupt enables RTC editing mode, allowing administrators 
 
 ![LCD Circuit](https://github.com/purellaavinash/Smart_lab_mini_project/blob/2e8e561f4df6cbd2e1e8a0da310e5061bfdb3fb5/LCD%20INTERFACE.png)
 
-### Keypad Interfacing
-
-![Keypad Circuit](images/keypad-circuit.png)
-
 ### RTC Interfacing
 
-![RTC Circuit](images/rtc-circuit.png)
-
-### IR Remote Interfacing
-
-![IR Circuit](images/ir-circuit.png)
-
-### Emergency Switch Interfacing
-
-![Emergency Circuit](images/emergency-circuit.png)
-
-##  Project Images
-
-### Hardware Setup
-
-![Hardware Setup](images/hardware-setup.jpg)
-
-### Proteus Simulation
-
-![Proteus Simulation](images/proteus-simulation.png)
-
-### Project Demonstration
-
-![Project Demo](images/project-demo.jpg)
-
+![RTC Circuit](https://github.com/purellaavinash/Smart_lab_mini_project/blob/2e8e561f4df6cbd2e1e8a0da310e5061bfdb3fb5/LCD%20INTERFACE.png)
 
 ##  Applications
 
