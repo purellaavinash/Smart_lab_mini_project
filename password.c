@@ -25,7 +25,7 @@ void password(void)
     u8 lastKey;
 
     // Display password prompt
-    StrLCD("<---PASSWORD--->");
+    StrLCD("Enter password");
 
     while(1)
     {
